@@ -1,2 +1,10 @@
-# nodoubtz-ethereum-website
-Ethereum ecosystem hub, network explorer, and wallet-ready Next.js 15 portal with Supabase &amp; Postgres telemetry (migrated cleanly to Tanker187).
+# Nodoubtz Ethereum Website
+
+Clean Next.js 15 Ethereum Mainnet & Layer 2 Portal hosted on `Tanker187` and wired for Vercel Postgres & Supabase telemetry.
+
+## Verification
+```bash
+pnpm install --frozen-lockfile
+pnpm typecheck
+pnpm build
+```
